@@ -13,3 +13,4 @@ A mediator between client and a private API. Clyde really receives the request, 
 * API KEY security.
 * Rate limit.
 * Query transformation.
+* Monitoring.
