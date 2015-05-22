@@ -24,3 +24,9 @@ Clyde can be used to makes accessible only some methods of the private API.
 
 * Producer: A private API we want to make public through Clyde.
 * Consumer: An identified user who consumes the API. It is also possible to consume a public Clyde API without authentication.
+
+
+Public API -> http://api.clyde.io
+
+Private API 1 -> http://custom-api1
+Private API 2 -> http://custom-api2
