@@ -19,3 +19,8 @@ Clyde can be used to makes accessible only some methods of the private API.
 * Transformers. The private API can have methods with parameters we don't want to make public. The goal of this filter is to translate a public parameter/s to the corresponding private parameter/s, for example, translate from a public `date` param to a private `initialDate/finalDate` parameters.
 * Validators. Allows to limit the allowed requests, for example, supposing a `date` parameter we can limit the number of days we can query.
 * Loggin/Monitoring.
+
+### Concepts
+
+* Producer: A private API we want to make public through Clyde.
+* Consumer: An identified user who consumes the API. It is also possible to consume a public Clyde API without authentication.
