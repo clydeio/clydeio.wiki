@@ -2,7 +2,7 @@
 
 The next figure summarizes the steps a request follows each time arrives to Clyde gateway.
 
-[![The big picture](https://github.com/clydeio/clyde/wiki/img/dataflow.png)](https://github.com/clydeio/clyde/wiki/img/dataflow.png)
+[![The big picture](https://github.com/clydeio/clydeio/wiki/img/dataflow.png)](https://github.com/clydeio/clydeio/wiki/img/dataflow.png)
 
 * Request passes through each *global prefilter* in the same order they are configured.
 * Request is redirected to the right provider and enters the *providers configuration zone*.

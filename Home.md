@@ -1,12 +1,12 @@
 Welcome to the ClydeIO documentation wiki !!!
 
-![logo](https://github.com/clydeio/clyde/wiki/img/logo.png)
+![logo](https://github.com/clydeio/clydeio/wiki/img/logo.png)
 
 ---
 
 ## About project's name
 
-Impressed by the [Kong](http://getkong.org/) project and by the need to protect a private API I started *Clyde* project. 
+Impressed by the [Kong](http://getkong.org/) project and by the need to protect a private API I started *Clyde* project.
 
 I choose Clyde name because it is, like Kong, the name of one of the most famous movie apes.
 

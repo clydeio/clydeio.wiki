@@ -9,7 +9,7 @@ Some plugins, like a *rate limiter*, could be flexible enough to be applied on a
 
 To achieve this, the filter needs to know a bit about the provider the request is addressed. For this purpose, each time a request enters in the *provider configuration zone* (see picture) a new property `provider` is set within the middleware's `request` object.
 
-![Provider's config](https://github.com/clydeio/clyde/wiki/img/provider_config.png)
+![Provider's config](https://github.com/clydeio/clydeio/wiki/img/provider_config.png)
 
 The `req.provider` object contains at least the next properties:
 
@@ -29,7 +29,7 @@ In the same way and, continue using a supposed *rate limiter* filter, it could b
 
 Clyde follows the convention that **any module that authenticates consumers (the users) must add a `user` object to the `request` object**:
 
-![Authentication config](https://github.com/clydeio/clyde/wiki/img/auth_config.png)
+![Authentication config](https://github.com/clydeio/clydeio/wiki/img/auth_config.png)
 
 The `req.user` object must contains at least a property `userId`:
 

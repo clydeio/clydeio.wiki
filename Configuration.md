@@ -63,7 +63,7 @@ On the other side, all requests that follows the pattern `http://clyde_server/B/
   "prefilters" : [
     {
       "id" : "logger",
-      "path" : "clyde-simple-access-log",
+      "path" : "clydeio-simple-access-log",
       "config" : {
         "directory" : "./tmp/log",
         "file" : "access-%DATE%.log"
@@ -79,7 +79,7 @@ On the other side, all requests that follows the pattern `http://clyde_server/B/
       "prefilters" : [
         {
           "id" : "cors",
-          "path" : "clyde-cors"
+          "path" : "clydeio-cors"
         }
       ]
     },
@@ -90,7 +90,7 @@ On the other side, all requests that follows the pattern `http://clyde_server/B/
       "prefilters" : [
 				{
           "id": "http-auth",
-          "path": "clyde-simple-http-auth",
+          "path": "clydeio-simple-http-auth",
           "config": {
             "realm": "providerB",
             "method": "basic",
