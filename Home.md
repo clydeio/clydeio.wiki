@@ -1,4 +1,4 @@
-
+![](img/logo.png)
 <img src="img/logo.png" alt="logo"/>
 
 Clyde is an open source NodeJS based API gateway.
