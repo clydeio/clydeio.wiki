@@ -6,4 +6,5 @@
   * [Configuration](Configuration)
 * [Using Clyde](Using-Clyde)
 * [Create a custom filter](Create-a-custom-filters)
+* [Available filters](Available-filters)
 * [Contribute](Contribute)
