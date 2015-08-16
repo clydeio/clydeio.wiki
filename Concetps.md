@@ -3,6 +3,11 @@
 
 Let's go to describe briefly the set of buzzwords related to Clyde:
 
+- [Provider (or Private API)](#provider-or-private-api)
+- [Public API](#public-api)
+- [Consumer](#consumer)
+- [Filter](#filter)
+
 ### Provider (or Private API)
 
 By *provider* or *private API* we mean a well implemented API which is not ready to be wide open publicly.
