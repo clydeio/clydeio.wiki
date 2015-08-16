@@ -6,7 +6,7 @@ Clyde allows to concentrate on the implementation of our API business logic, lea
 
 ## What is a gateway?
 
-A gateway is a single entry point responsible to receives requests and redirects to the right API implementation meanwhile applies any number of so called *filter* before and/or after redirecting the request. We can understand a gateway like a mix between a firewall and proxy.
+A gateway is a single entry point responsible to receives requests and redirects to the right API implementation meanwhile applies any number of so called *filter* before and/or after redirecting the request. We can understand a gateway like a mix between a firewall and proxy. Note, [API gateways](http://microservices.io/patterns/apigateway.html) are also a pattern extensively used on microservices architectures.
 
 ![Clyde](img/clyde.png)
 
