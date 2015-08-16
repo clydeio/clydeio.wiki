@@ -5,4 +5,5 @@
   * [Conventions](Conventions)
   * [Configuration](Configuration)
 * [Using Clyde](Using-Clyde)
+* [Create a custom filter](Custom-Filter)
 * [Contribute](Contribute)
