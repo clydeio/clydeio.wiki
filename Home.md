@@ -1,5 +1,5 @@
 
-<img src="doc/img/logo.png" alt="logo"/>
+<img src="img/logo.png" alt="logo"/>
 
 Clyde is an open source NodeJS based API gateway.
 
