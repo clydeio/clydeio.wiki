@@ -13,7 +13,3 @@ I choose Clyde name because it is, like Kong, the name of one of the most famous
 ## About the logo
 
 Looking for an orangutan image I found this nice image, at [the noun project](https://thenounproject.com/), authored by [Gabriele Malaspina](https://thenounproject.com/gabrielemalaspina/icon/78968/).
-
-## Note about using images on the wiki
-
-All the images used on the wiki must be hosted in the wiki repository, within the `img` folder.
