@@ -3,6 +3,6 @@
   * [Concepts](Concetps)
   * [Data Workflow](Data-Workflow)
   * [Conventions](Conventions)
+  * [Configuring Clyde](Configuring-Clyde)
 * [Using Clyde](Using-Clyde)
-* [Configuring Clyde](Configuring-Clyde)
 * [Contribute](Contribute)
