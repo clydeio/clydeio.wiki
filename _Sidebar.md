@@ -1,2 +1,2 @@
-* [Home](Home)
-* [Introduction](intro.md)
+* [Home](/)
+* [Introduction](Introducing-Clyde)
