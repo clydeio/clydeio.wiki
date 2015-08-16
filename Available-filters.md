@@ -4,7 +4,7 @@
 * [Simple Rate Limit](https://github.com/clydeio/clyde-simple-rate-limiter). Limits access globally, by consumer or by providers.
 * [Simple HMAC Authentication](https://github.com/clydeio/clyde-hmac-auth). Authenticates consumers following HMAC security scheme.
 * [Simple HTTP Authentication](https://github.com/clydeio/clyde-simple-http-auth). Authenticates consumers using basic or digest authentication methods.
-* [CORS](https://github.com/clydeio/clyde-cors). Enables Cross Origin Resource Sharing (CORS) whic allows AJAX requests.
+* [CORS](https://github.com/clydeio/clyde-cors). Enables Cross Origin Resource Sharing (CORS) which allows AJAX requests.
 * [Request Size Limit](https://github.com/clydeio/clyde-request-size-limiter). Block requests depending on its body length.
 
 
