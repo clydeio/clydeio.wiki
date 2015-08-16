@@ -1,5 +1,3 @@
-## Creating custom filters
-
 Create new filters is extremely simple (and more if you are a NodeJS developer with some experience using *connect* or *express*).
 
 A filter requires to create a module that exports an `init(name , config)` method responsible to return a middleware function:
